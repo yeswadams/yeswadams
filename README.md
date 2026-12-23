@@ -35,10 +35,22 @@ Welcome to my world...
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://yeswadams-githubstats.vercel.app" alt="Adams Yeswa's GitHub Stats" />
-  <img height="170" src="https://yeswadams-githubstats.vercel.app" alt="Most Used Languages" />
+  <img
+    height="170"
+    src="https://yeswadams-githubstats.vercel.app/api?username=yeswadams&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    alt="Adams Yeswa's GitHub Stats"
+  />
+  <img
+    height="170"
+    src="https://yeswadams-githubstats.vercel.app/api/top-langs/?username=yeswadams&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most Used Languages"
+  />
 </p>
 
 <p align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
+  <img
+    src="https://streak-stats.demolab.com?user=yeswadams&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
+
