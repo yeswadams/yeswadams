@@ -34,23 +34,25 @@ Welcome to my world...
 
 ## GitHub Stats
 
+
 <p align="center">
   <img
     height="170"
-    src="https://yeswadams-githubstats.vercel.app/api?username=yeswadams&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    src="https://yeswadams-githubstats.vercel.app/api?username=yeswadams&show_icons=true&theme=github_dark&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&border_color=000000&hide_border=true&count_private=true"
     alt="Adams Yeswa's GitHub Stats"
   />
   <img
     height="170"
-    src="https://yeswadams-githubstats.vercel.app/api/top-langs/?username=yeswadams&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://yeswadams-githubstats.vercel.app/api/top-langs/?username=yeswadams&layout=compact&theme=github_dark&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&border_color=000000&hide_border=true"
     alt="Most Used Languages"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=yeswadams&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com?user=yeswadams&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888&hide_border=true"
     alt="GitHub Streak"
   />
 </p>
+
 
