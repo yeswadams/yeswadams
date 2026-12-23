@@ -35,8 +35,8 @@ Welcome to my world...
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://vercel.app" alt="Adams Yeswa's GitHub Stats" />
-  <img height="170" src="https://vercel.app" alt="Most Used Languages" />
+  <img height="170" src="https://yeswadams-githubstats.vercel.app" alt="Adams Yeswa's GitHub Stats" />
+  <img height="170" src="https://yeswadams-githubstats.vercel.app" alt="Most Used Languages" />
 </p>
 
 <p align="center">
